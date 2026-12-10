@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planificateur JDR — Éditeur de niveau</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>Planificateur JDR</h1>
+      </div>
+
+      <div class="topbar-group" aria-label="Forme et dimensions de la grille">
+        <label class="inline-field" title="Forme par défaut de la carte">
+          <span>Forme</span>
+          <select id="grid-shape" class="topbar-select">
+            <option value="rect">Rectangle</option>
+            <option value="circle">Rond</option>
+          </select>
+        </label>
+        <span id="grid-rect-fields" class="inline-group">
+          <label class="inline-field" title="Nombre de colonnes (axe X)">
+            <span>Colonnes</span>
+            <input type="number" id="grid-cols" min="2" max="60" value="16">
+          </label>
+          <span class="sep-x" aria-hidden="true">×</span>
+          <label class="inline-field" title="Nombre de lignes (axe Y)">
+            <span>Lignes</span>
+            <input type="number" id="grid-rows" min="2" max="60" value="12">
+          </label>
+        </span>
+        <span id="grid-circle-fields" class="inline-group hidden">
+          <label class="inline-field" title="Diamètre du disque en cases">
+            <span>Diamètre</span>
+            <input type="number" id="grid-diameter" min="3" max="60" value="14">
+          </label>
+        </span>
+        <button type="button" id="btn-apply-grid" class="btn btn-accent">Appliquer</button>
+      </div>
+
+      <div class="topbar-group" aria-label="Zoom">
+        <button type="button" id="btn-zoom-out" class="btn btn-icon" title="Zoom arrière (-)">−</button>
+        <span id="zoom-label" class="zoom-readout">100%</span>
+        <button type="button" id="btn-zoom-in" class="btn btn-icon" title="Zoom avant (+)">+</button>
+        <button type="button" id="btn-zoom-fit" class="btn" title="Ajuster la vue">Ajuster</button>
+      </div>
+
+      <div class="topbar-group" aria-label="Historique">
+        <button type="button" id="btn-undo" class="btn" title="Annuler (Ctrl+Z)" disabled>↶ Annuler</button>
+        <button type="button" id="btn-redo" class="btn" title="Rétablir (Ctrl+Y)" disabled>↷ Rétablir</button>
+      </div>
+
+      <div class="topbar-group topbar-actions" aria-label="Fichier et exports">
+        <button type="button" id="btn-clear" class="btn btn-danger-outline" title="Réinitialiser la carte">Nouveau</button>
+        <button type="button" id="btn-save-json" class="btn" title="Exporter en JSON">Sauvegarder JSON</button>
+        <button type="button" id="btn-load-json" class="btn" title="Importer un fichier JSON">Charger JSON</button>
+        <input type="file" id="file-load-json" accept=".json,application/json" hidden>
+        <button type="button" id="btn-export-png" class="btn btn-accent" title="Exporter l'image PNG">Export PNG</button>
+        <button type="button" id="btn-export-schematic" class="btn" title="Exporter en schéma N&amp;B (Draw.io / VTT)">Export Schéma</button>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Workspace -->
+    <div class="workspace">
+      <!-- Left Sidebar: Tools, Floor Height, Element Palette, Display -->
+      <aside class="sidebar sidebar-left">
+        <section class="panel-section">
+          <h2 class="section-title">Outils</h2>
+          <div class="tool-grid">
+            <button type="button" class="tool-btn active" data-tool="select" title="Sélectionner, déplacer ou étirer les poignées (V)">
+              <span class="tool-key">V</span>
+              <span class="tool-label">Sélection / Poignées</span>
+            </button>
+            <button type="button" class="tool-btn" data-tool="height" title="Modifier la hauteur du sol par 0.5h (H)">
+              <span class="tool-key">H</span>
+              <span class="tool-label">Hauteur du sol</span>
+            </button>
+            <button type="button" class="tool-btn" data-tool="place" title="Déposer un élément sur une case (E)">
+              <span class="tool-key">E</span>
+              <span class="tool-label">Déposer un élément</span>
+            </button>
+            <button type="button" class="tool-btn" data-tool="erase" title="Supprimer ou restaurer des cases de la carte (G)">
+              <span class="tool-key">G</span>
+              <span class="tool-label">Cases de la carte</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="panel-section" id="panel-erase-tools">
+          <h2 class="section-title">Forme de la carte <span class="badge">G</span></h2>
+          <div class="segmented" role="group" aria-label="Mode de modification des cases">
+            <button type="button" class="seg-btn active" data-erase-sub="erase" title="Supprimer des cases (clic D restaure)">Supprimer</button>
+            <button type="button" class="seg-btn" data-erase-sub="restore" title="Restaurer des cases supprimées (clic D supprime)">Restaurer</button>
+          </div>
+          <p class="muted micro-hint">Clic gauche applique • Clic droit inverse.</p>
+        </section>
+
+        <section class="panel-section" id="panel-height-tools">
+          <h2 class="section-title">Hauteur du sol <span class="badge">pas 0.5h</span></h2>
+          <div class="segmented" role="group" aria-label="Mode de hauteur">
+            <button type="button" class="seg-btn active" data-height-sub="paint" title="Peindre la hauteur choisie">Peindre valeur</button>
+            <button type="button" class="seg-btn" data-height-sub="step" title="Clic gauche +0.5h, Clic droit -0.5h">Clic G +0.5h / D -0.5h</button>
+          </div>
+
+          <div class="stepper-row">
+            <button type="button" id="btn-height-dec" class="btn btn-icon" title="Diminuer de 0.5h">−0.5</button>
+            <div id="height-value-display" class="stepper-value">+0.5h</div>
+            <button type="button" id="btn-height-inc" class="btn btn-icon" title="Augmenter de 0.5h">+0.5</button>
+          </div>
+
+          <div class="preset-grid" aria-label="Hauteurs prédéfinies">
+            <button type="button" class="preset-btn" data-height-preset="-1">-1</button>
+            <button type="button" class="preset-btn" data-height-preset="-0.5">-0.5</button>
+            <button type="button" class="preset-btn" data-height-preset="0">0</button>
+            <button type="button" class="preset-btn active" data-height-preset="0.5">0.5</button>
+            <button type="button" class="preset-btn" data-height-preset="1">1</button>
+            <button type="button" class="preset-btn" data-height-preset="1.5">1.5</button>
+            <button type="button" class="preset-btn" data-height-preset="2">2</button>
+            <button type="button" class="preset-btn" data-height-preset="2.5">2.5</button>
+            <button type="button" class="preset-btn" data-height-preset="3">3</button>
+          </div>
+        </section>
+
+        <section class="panel-section" id="panel-element-palette">
+          <h2 class="section-title">Palette d'éléments</h2>
+          <div class="palette-list">
+            <button type="button" class="palette-item" data-el-type="wall">
+              <span class="swatch swatch-wall"></span>
+              <span class="palette-info">
+                <span class="palette-name">Mur plein</span>
+                <span class="palette-meta">défaut 2.0h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="tall">
+              <span class="swatch swatch-tall"></span>
+              <span class="palette-info">
+                <span class="palette-name">Obstacle haut / Rack</span>
+                <span class="palette-meta">défaut 1.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item active" data-el-type="cover">
+              <span class="swatch swatch-cover"></span>
+              <span class="palette-info">
+                <span class="palette-name">Couvert bas / Caisse</span>
+                <span class="palette-meta">défaut 0.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="table">
+              <span class="swatch swatch-table"></span>
+              <span class="palette-info">
+                <span class="palette-name">Table + chaises</span>
+                <span class="palette-meta">défaut 0.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="glass">
+              <span class="swatch swatch-glass"></span>
+              <span class="palette-info">
+                <span class="palette-name">Vitre / Champ</span>
+                <span class="palette-meta">défaut 1.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="pillar">
+              <span class="swatch swatch-pillar"></span>
+              <span class="palette-info">
+                <span class="palette-name">Pilier rond</span>
+                <span class="palette-meta">défaut 2.0h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="stairs">
+              <span class="swatch swatch-stairs"></span>
+              <span class="palette-info">
+                <span class="palette-name">Escalier / Rampe</span>
+                <span class="palette-meta">défaut 0.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="door">
+              <span class="swatch swatch-door"></span>
+              <span class="palette-info">
+                <span class="palette-name">Porte</span>
+                <span class="palette-meta">défaut 1.5h</span>
+              </span>
+            </button>
+            <button type="button" class="palette-item" data-el-type="zone">
+              <span class="swatch swatch-zone"></span>
+              <span class="palette-info">
+                <span class="palette-name">Zone / Marquage</span>
+                <span class="palette-meta">défaut 0h</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 class="section-title">Affichage</h2>
+          <div class="checkbox-list">
+            <label class="check-row">
+              <input type="checkbox" id="opt-show-grid" checked>
+              <span>Afficher la grille</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="opt-show-heights" checked>
+              <span>Afficher hauteurs du sol</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="opt-show-labels" checked>
+              <span>Afficher noms &amp; hauteurs</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="opt-schematic-mode">
+              <span>Mode Schéma N&amp;B</span>
+            </label>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Center Viewport -->
+      <main class="viewport-wrap">
+        <div id="viewport" class="viewport">
+          <svg id="map-svg" xmlns="http://www.w3.org/2000/svg" tabindex="0">
+            <g id="layer-floor"></g>
+            <g id="layer-grid"></g>
+            <g id="layer-elements"></g>
+            <g id="layer-handles"></g>
+          </svg>
+        </div>
+
+        <footer class="statusbar">
+          <span id="status-coords" class="status-pill">Case : —</span>
+          <span id="status-floor-height" class="status-pill">Sol : —</span>
+          <span id="status-hint" class="status-hint">Sélectionnez un élément pour étirer ou rétracter chaque case indépendamment.</span>
+        </footer>
+      </main>
+
+      <!-- Right Inspector -->
+      <aside class="sidebar sidebar-right">
+        <div id="inspector-empty" class="inspector-empty">
+          <h2 class="section-title">Inspecteur</h2>
+          <p class="muted">Aucun élément sélectionné.</p>
+          <div class="guide-box">
+            <h3>Comment sculpter un élément</h3>
+            <ul>
+              <li><strong>Déposer :</strong> choisissez un élément à gauche (ou touche <code>E</code>) puis cliquez sur une case.</li>
+              <li><strong>Étendre une case :</strong> cliquez une case d'un élément pour l'activer (contour ambre), puis <strong>cliquez ou glissez</strong> une des 4 poignées circulaires (N/S/E/O) pour ajouter ou retirer des cases sur cet axe.</li>
+              <li><strong>Forme en L / coin :</strong> étendez de 1 case à l'Est, cliquez cette nouvelle case, puis étendez au Sud ou au Nord.</li>
+              <li><strong>Déplacer :</strong> glissez le corps d'un élément sélectionné pour le déplacer d'une case à l'autre.</li>
+              <li><strong>Forme de carte :</strong> choisissez <em>Rectangle</em> ou <em>Rond</em> en haut, ou utilisez l'outil <code>G</code> pour supprimer / restaurer des cases librement.</li>
+              <li><strong>Sol :</strong> 1 unité = hauteur d'homme, incrément de <code>0.5h</code> (demi-hauteur).</li>
+            </ul>
+            <h3>Raccourcis</h3>
+            <ul class="shortcuts-list">
+              <li><code>V</code> Sélection / Poignées</li>
+              <li><code>H</code> Hauteur du sol</li>
+              <li><code>E</code> Déposer un élément</li>
+              <li><code>G</code> Supprimer / restaurer des cases</li>
+              <li><code>R</code> Pivoter (90°)</li>
+              <li><code>Ctrl+D</code> Dupliquer</li>
+              <li><code>Suppr</code> Supprimer l'élément</li>
+              <li><code>Ctrl+Z</code> / <code>Ctrl+Y</code> Annuler / Rétablir</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="inspector-element" class="inspector-element hidden">
+          <h2 class="section-title">Élément sélectionné</h2>
+
+          <div class="prop-group">
+            <label class="prop-label" for="prop-type">Type</label>
+            <select id="prop-type" class="input-control">
+              <option value="wall">Mur plein</option>
+              <option value="tall">Obstacle haut / Rack</option>
+              <option value="cover">Couvert bas / Caisse</option>
+              <option value="table">Table + chaises</option>
+              <option value="glass">Vitre / Champ</option>
+              <option value="pillar">Pilier rond</option>
+              <option value="stairs">Escalier / Rampe</option>
+              <option value="door">Porte</option>
+              <option value="zone">Zone / Marquage</option>
+            </select>
+          </div>
+
+          <div class="prop-group">
+            <label class="prop-label" for="prop-label">Nom / Étiquette</label>
+            <input type="text" id="prop-label" class="input-control" placeholder="Ex : Comptoir, Serveur A...">
+          </div>
+
+          <div class="prop-group">
+            <span class="prop-label">Hauteur de l'élément (pas 0.5h)</span>
+            <div class="stepper-row compact">
+              <button type="button" id="prop-height-dec" class="btn btn-icon">−0.5</button>
+              <div id="prop-height-val" class="stepper-value">0.5h</div>
+              <button type="button" id="prop-height-inc" class="btn btn-icon">+0.5</button>
+            </div>
+          </div>
+
+          <div class="prop-group">
+            <span class="prop-label">Couleur personnalisée</span>
+            <div class="color-row">
+              <input type="color" id="prop-color" value="#6b778d">
+              <button type="button" id="btn-prop-color-reset" class="btn">Par défaut</button>
+            </div>
+          </div>
+
+          <div class="prop-group" id="prop-rotation-row">
+            <span class="prop-label">Orientation</span>
+            <div class="rotation-row">
+              <button type="button" id="btn-prop-rotate" class="btn">↻ Pivoter 90° (R)</button>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <div class="prop-group">
+            <h3 class="subsection-title">Forme &amp; Case active</h3>
+            <div class="shape-stats">
+              <div>Surface : <strong id="prop-cell-count">1 case</strong></div>
+              <div>Case active : <strong id="prop-active-cell">—</strong></div>
+            </div>
+
+            <div class="dpad-wrap" aria-label="Étendre la case active">
+              <button type="button" id="btn-ext-n" class="btn dpad-btn dpad-n" title="Ajouter une case au Nord">↑ N</button>
+              <button type="button" id="btn-ext-w" class="btn dpad-btn dpad-w" title="Ajouter une case à l'Ouest">← O</button>
+              <div class="dpad-center" aria-hidden="true"></div>
+              <button type="button" id="btn-ext-e" class="btn dpad-btn dpad-e" title="Ajouter une case à l'Est">E →</button>
+              <button type="button" id="btn-ext-s" class="btn dpad-btn dpad-s" title="Ajouter une case au Sud">↓ S</button>
+            </div>
+
+            <button type="button" id="btn-remove-cell" class="btn btn-danger-outline full-width">Retirer cette case</button>
+          </div>
+
+          <hr class="divider">
+
+          <div class="prop-actions">
+            <button type="button" id="btn-duplicate-el" class="btn full-width">Dupliquer (Ctrl+D)</button>
+            <button type="button" id="btn-delete-el" class="btn btn-danger full-width">Supprimer l'élément</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

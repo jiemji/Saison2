@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "active_style": "cel_shaded_cyberware",
+  "output_defaults": {
+    "directory": "cards/illustrations",
+    "canvas_ratio": "4:3",
+    "background_mode": "solid",
+    "safe_margin_percent": 12,
+    "use_rarity_accents": false
+  },
+  "evolution_principles": {
+    "reference_role": "L'image de référence définit le squelette formel (pose, angle, proportions, cadrage et zones anatomiques modulaires), même lorsqu'elle est dessinée dans un rendu neutre gris/acier.",
+    "anatomy_evolution": "Conserver intactes les zones invariantes pour la reconnaissance immédiate du type, et modifier physiquement uniquement les 1 à 2 zones anatomiques ciblées par la fonctionnalité (ouverture de carénage, vérins, lames, buses, capteurs, blindages, etc.) sans masquer ni déformer les zones voisines.",
+    "full_style_transposition": "Transposer à 100 % l'ensemble de l'illustration — zones invariantes ET mécanismes ajoutés — dans le rendu, la palette, le trait et l'éclairage du preset sélectionné, sans jamais laisser subsister de surface neutre brute issue du gabarit de référence."
+  },
+  "styles": {
+    "tactical_flat_olive": {
+      "display_name": "Vectoriel Tactique Flat Olive",
+      "description": "Style graphique minimaliste en aplats géométriques vert olive sur fond noir pur, parfaitement cohérent avec les cartes d'implants existantes.",
+      "medium_and_rendering": "Illustration vectorielle 2D en aplats francs (flat geometric vector art), formes facettées épurées sans textures granuleuses ni rendu photoréaliste.",
+      "linework_and_shading": "Absence de contours noirs épais ; volumes suggérés exclusivement par des facettes polygonales nettes et 3 à 4 valeurs de vert olive bien tranchées, sans dégradés mous.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme sans vignette ni motif)",
+        "primary": "#89B378 (vert sauge clair pour les faces exposées)",
+        "secondary": "#567A45 (vert olive moyen pour les masses principales)",
+        "shadows": "#385723 et #1F3014 (vert olive sombre pour les creux, articulations et faces ombrées)",
+        "accent_functional": "Vert olive lumineux #A8D094 ou très rare accent discret uniquement si exigé par la fonction"
+      },
+      "lighting": "Éclairage directionnel synthétique venant du haut-gauche, créant des plans nets éclairés vs ombrés.",
+      "reference_adherence": {
+        "silhouette": "Respecter fidèlement l'enveloppe anatomique générale et l'échelle relative du modèle de référence.",
+        "angle_and_pose": "Conserver exactement l'angle de vue, l'orientation et la posture de l'image de référence.",
+        "style_transfer_rule": "Traduire chaque nouvelle fonctionnalité mécanique en facettes géométriques plates utilisant strictement la même palette vert olive et le même niveau de simplification."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Reconstruire entièrement les zones invariantes du gabarit neutre en facettes géométriques plates sans contours noirs épais, exclusivement dans les 3–4 valeurs vert olive (#89B378, #567A45, #385723, #1F3014).",
+        "functional_integration": "Simplifier la mécanique ajoutée (lames, vérins, buses, blindages) en polygones épurés et plans tranchés vert olive parfaitement intégrés à l'angle et aux masses du gabarit.",
+        "cohesion_check": "Vérifier qu'aucun gris neutre d'origine, contour sombre épais ni couleur néon vive ne subsiste ; l'ensemble doit ressembler à une icône vectorielle flat olive unifiée."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Icône/illustration d'implant centrée, très lisible à petite taille (format carte à jouer), bords propres et nets, zéro bruit de fond.",
+      "negative_directives": "Aucun cadre de carte, aucun bandeau vert supérieur ou inférieur, aucun texte, aucun chiffre, aucun photoréalisme, aucun dégradé flou, aucun halo néon baveux, aucun personnage autour."
+    },
+    "cyberpunk_illustrative": {
+      "display_name": "Cyberpunk Semi-Réaliste Illustré",
+      "description": "Illustration cyberpunk détaillée à fort volume 3D, matériaux métalliques/carbone et éclairage studio dramatique sur fond noir.",
+      "medium_and_rendering": "Illustration concept-art semi-réaliste de haute précision (hard-surface sci-fi rendering), surfaces en titane brossé, fibre de carbone, polymères tactiques et micro-câblage crédible.",
+      "linework_and_shading": "Rendu peint détaillé avec spécularités métalliques nettes, micro-chanfreins, gravures mécaniques et occlusion ambiante prononcée.",
+      "palette": {
+        "background": "#000000 (fond noir studio pur isolant totalement l'implant)",
+        "primary": "Acier titane gris sombre, carbone mat et alliage anthracite",
+        "secondary": "Bronze industriel, céramique tactique ou polymère gris moyen",
+        "shadows": "Noir profond #0A0C0F avec occlusion nette dans les joints",
+        "accent_functional": "Cyan électrique #00E5FF ou ambre chaud #FF8C1A strictement ciblé sur les indicateurs actifs de la fonction"
+      },
+      "lighting": "Éclairage studio contrasté (key light froide zénithale + rim-light cyan/ambre détachant nettement la silhouette du fond noir).",
+      "reference_adherence": {
+        "silhouette": "Préserver l'architecture globale, les proportions et les points d'attache de la référence.",
+        "angle_and_pose": "Maintenir strictement l'orientation et la perspective de l'image de référence.",
+        "style_transfer_rule": "Réinterpréter le modèle de référence en pièce mécanique réaliste haut de gamme tout en sculptant ses ajouts fonctionnels directement dans le châssis."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Re-texturer intégralement les plaques neutres du modèle en titane brossé, fibre de carbone tissée et polymères tactiques avec micro-chanfreins, gravures et spécularités PBR réalistes.",
+        "functional_integration": "Ouvrir ou modifier physiquement le châssis sur la zone ciblée pour loger la mécanique ajoutée (pistons, câblage gainé, ressorts, optiques ou lames composites) avec un réalisme industriel crédible et un point lumineux cyan/ambre ciblé.",
+        "cohesion_check": "Vérifier que la base et les ajouts partagent exactement le même niveau de détail mécanique, la même occlusion ambiante et le même rim-light studio sur fond #000000."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Objet cybernétique isolé en présentation produit/catalogue militaire, netteté maximale sur toute la pièce, reflets maîtrisés.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucun logo commercial lisible, aucun membre humain chair/sang sauf demande explicite, aucun décor d'arrière-plan."
+    },
+    "ripperdoc_blueprint": {
+      "display_name": "Schéma Médical Ripperdoc / Blueprint HUD",
+      "description": "Vue technique holographique façon moniteur chirurgical de ripperdoc, tracés vectoriels lumineux et coupe partielle sur fond noir-nuit.",
+      "medium_and_rendering": "Schéma technique médical-cybernétique (wireframe + vectoriel translucide en coupe partielle / X-ray HUD), lisibilité chirurgicale ultra-précise.",
+      "linework_and_shading": "Traits fins et nets de différentes épaisseurs (contour principal brillant, mécanismes internes en tracé secondaire fin, hachures techniques subtiles).",
+      "palette": {
+        "background": "#050A0F (noir-bleu abyssal uniforme)",
+        "primary": "#38F2FF (cyan holographique net pour la silhouette principale)",
+        "secondary": "#1D8A99 (bleu-sarcelle translucide pour les couches internes)",
+        "shadows": "#0B2430 (remplissage semi-opaque très sombre)",
+        "accent_functional": "#FF4D6D ou #64FF8F pour mettre en surbrillance la zone modifiée par la fonctionnalité"
+      },
+      "lighting": "Auto-luminescence propre type écran OLED médical, lueur contrôlée sans surexposition ni flou excessif.",
+      "reference_adherence": {
+        "silhouette": "Calquer la silhouette exacte de la référence comme gabarit du schéma.",
+        "angle_and_pose": "Alignement orthographique ou profil identique à la référence.",
+        "style_transfer_rule": "Mettre en évidence la fonctionnalité ajoutée par un code couleur de surbrillance et une vue interne mécanique lisible."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Convertir le gabarit neutre en tracé vectoriel holographique cyan (#38F2FF) et bleu-sarcelle translucide (#1D8A99) sur fond #050A0F, en rendant la structure interne partiellement visible en coupe technique.",
+        "functional_integration": "Dessiner l'organe ou mécanisme fonctionnel ajouté en vue écorchée précise et le détacher visuellement par la teinte de surbrillance chirurgicale (#FF4D6D ou #64FF8F) et des hachures techniques fines.",
+        "cohesion_check": "Vérifier qu'il ne reste aucun aplat opaque gris du gabarit neutre et aucune annotation textuelle ou chiffrée sur le blueprint."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Esthétique diagramme médical high-tech sans annotations textuelles, géométrie chirurgicale précise, repères abstraits purement graphiques.",
+      "negative_directives": "Aucun texte, aucun chiffre, aucune légende écrite, aucune flèche avec étiquette, aucun cadre de carte, aucun fond grille trop chargé."
+    },
+    "neon_synth_vector": {
+      "display_name": "Vectoriel Néo-Synthétique Néon",
+      "description": "Illustration vectorielle moderne à fort contraste (anthracite + arêtes néon ciblées) sur fond noir, inspirée des jeux de plateau sci-fi contemporains.",
+      "medium_and_rendering": "Illustration vectorielle moderne épurée (stylized hard-edge vector), panneaux d'armure lisibles et formes dynamiques nettes.",
+      "linework_and_shading": "Contours nets et arêtes biseautées lumineuses, ombrage cel-shaded à 2-3 paliers francs.",
+      "palette": {
+        "background": "#000000 (noir pur)",
+        "primary": "#2B303A et #444B5A (gris anthracite et graphite froid)",
+        "secondary": "#1A1D24 (plaques mécaniques sombres)",
+        "shadows": "#0D0F14 (ombres dures)",
+        "accent_functional": "Néon vif ciblé selon la nature de l'implant (cyan #00F0FF, magenta #FF2A85 ou lime #9EFF00)"
+      },
+      "lighting": "Éclairage contrasté par liserés lumineux (edge-glow net) soulignant les zones d'activation de l'implant.",
+      "reference_adherence": {
+        "silhouette": "Conserver strictement la découpe extérieure et les proportions de la référence.",
+        "angle_and_pose": "Respecter exactement l'angle et la direction de pose du modèle.",
+        "style_transfer_rule": "Adapter la référence vers un rendu vectoriel moderne high-tech où la fonctionnalité brille par un accent néon dédié."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Transposer les segments invariants du gabarit en plaques d'armure vectorielles anthracite (#2B303A / #444B5A) à ombrage dur cel-shaded (#0D0F14) et biseaux lumineux nets.",
+        "functional_integration": "Intégrer les pièces ajoutées sous forme de modules anguleux modernes soulignés par un liseré edge-glow néon franc (cyan #00F0FF, magenta #FF2A85 ou lime #9EFF00).",
+        "cohesion_check": "Vérifier le contraste fort entre carrosserie anthracite mate et arêtes néon franches, sans flou baveux ni rendu gris fade."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Contraste immédiat à distance de jeu de table, formes claires, lisibilité instantanée des modules fonctionnels.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucune typographie, aucun flou gaussien excessif, aucun fond texturé."
+    },
+    "cel_shaded_cyberware": {
+      "display_name": "Cel-Shaded Cyberware (style Molten Vow)",
+      "description": "Illustration 2D cel-shaded haute lisibilité pour icônes et cartes d'implants : métal chromé stylisé, contours sombres nets et accents lumineux saturés.",
+      "medium_and_rendering": "Illustration 2D vectorielle/digitale en cel-shading propre (stylized game-icon cel-shaded rendering), plaques métalliques gris-acier et chrome stylisés à lecture immédiate.",
+      "linework_and_shading": "Contours encrés sombres réguliers et nets autour de chaque pièce, complétés par un très fin rim-light clair externe pour détacher nettement la silhouette du fond noir ; ombrage en 2 à 3 paliers francs avec reflets spéculaires stylisés sans dégradés mous.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme sans vignette)",
+        "primary": "#C7D3E3 et #8D9CB0 (acier chromé clair et gris métallique froid)",
+        "secondary": "#434E5E (graphite sombre pour les articulations et sous-structures)",
+        "shadows": "#1E242E (ombres tranchées bleutées)",
+        "accent_functional": "Cyan #00E5FF, magenta #FF2A85 ou ambre #FF9500 saturés, strictement ciblés sur le mécanisme actif de l'implant"
+      },
+      "lighting": "Éclairage franc à fort contraste créant des reflets blancs nets sur les arêtes métalliques et une lueur propre dans les zones actives.",
+      "reference_adherence": {
+        "silhouette": "Respecter fidèlement l'enveloppe anatomique, les proportions et la découpe du modèle de référence.",
+        "angle_and_pose": "Conserver exactement l'angle de vue, l'orientation et la posture de l'image de référence.",
+        "style_transfer_rule": "Traduire la référence et les ajouts fonctionnels dans une grammaire d'icône cel-shaded épurée et percutante, lisible au premier coup d'œil."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Habiller toutes les zones invariantes en acier chromé stylisé (#C7D3E3, #8D9CB0, #434E5E) avec contours sombres nets, ombrage cel-shaded en 2–3 paliers francs et fin rim-light clair externe.",
+        "functional_integration": "Sculpter le mécanisme ajouté dans la même stylisation d'icône épurée, avec reflets spéculaires blancs nets et un point focal lumineux saturé (cyan #00E5FF, magenta #FF2A85 ou ambre #FF9500) réservé à la fonction active.",
+        "cohesion_check": "Vérifier l'unité absolue des épaisseurs de contour et du cel-shading entre la silhouette de base et les ajouts, sans micro-détails illisibles."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Esthétique de carte ou icône d'inventaire cyberpunk haute lisibilité, pièces mécaniques nettes et expressives, zéro micro-bruit.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucun chiffre, aucun photoréalisme granuleux, aucun flou excessif, aucun décor d'arrière-plan."
+    },
+    "gritty_ink_screentone": {
+      "display_name": "Encre & Trames BD N&B (style Pipeburn)",
+      "description": "Illustration bande dessinée / manga cyberpunk noir et blanc à fort contraste : encrage manuel nerveux, hachures mécaniques et trames de points (screentones).",
+      "medium_and_rendering": "Illustration bande dessinée monochrome noir et blanc (traditional ink & screentone comic art), esthétique ripperdoc gritty et organo-mécanique.",
+      "linework_and_shading": "Encrage manuel nerveux à épaisseur de trait dynamique, hachures croisées précises le long des plaques et câbles, trames de points (halftone screentones) pour les gris intermédiaires et masses d'ombres noires profondes.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#F5F5F5 (blanc pur et gris très clair tramé pour détacher fortement l'implant du fond noir)",
+        "secondary": "#8C8C8C à #B8B8B8 (trames halftone et gris moyens texturés)",
+        "shadows": "#0A0A0A (aplat d'encre noire dense)",
+        "accent_functional": "Aucune couleur : contraste obtenu par densité de hachures, trames serrées et blancs éclatants sur la zone modifiée"
+      },
+      "lighting": "Éclairage dramatique chiaroscuro avec rim-light blanc net tout autour de la silhouette pour isoler parfaitement la pièce sur le fond noir.",
+      "reference_adherence": {
+        "silhouette": "Conserver fidèlement la silhouette générale, la posture et la lisibilité de l'image de référence.",
+        "angle_and_pose": "Maintenir exactement l'orientation, la perspective et le cadrage de la référence.",
+        "style_transfer_rule": "Réinterpréter le modèle de référence et ses ajouts fonctionnels en dessin encré de bande dessinée avec hachures mécaniques et trames halftone."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Convertir intégralement les zones invariantes du gabarit neutre en dessin encré noir & blanc à trait dynamique, hachures croisées, trames de points halftone dans les ombres et rim-light blanc net détachant la silhouette du fond #000000.",
+        "functional_integration": "Dessiner les pièces ajoutées (vérins, câbles, lames, ouvertures de carénage) avec le même encrage nerveux brut et concentrer les blancs éclatants + trames serrées sur l'organe fonctionnel actif.",
+        "cohesion_check": "Vérifier que 100 % de l'image est strictement monochrome noir et blanc (aucun pixel coloré ni aplat gris numérique lisse non tramé)."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "100 % noir et blanc sans aucune teinte colorée, rendu planche de comic indie / manga cybernétique imprimée, contraste fort garantissant la lecture sur fond noir.",
+      "negative_directives": "Aucune couleur, aucun lavis coloré, aucun néon coloré, aucun cadre de carte, aucune bulle de dialogue, aucun texte, aucun rendu 3D lisse."
+    },
+    "comic_cel_hybrid": {
+      "display_name": "Hybride Encrage BD + Cel-Shading Néon",
+      "description": "Fusion entre l'encrage nerveux à hachures/trames (style Pipeburn) et les aplats métalliques cel-shaded à accents néon (style Molten Vow).",
+      "medium_and_rendering": "Illustration comic-tech hybride combinant un encrage BD expressif (hachures fines et micro-trames halftone dans les ombres) avec un cel-shading net et des lueurs néon ciblées.",
+      "linework_and_shading": "Trait encré noir dynamique avec hachures mécaniques sur les biseaux et zones d'ombre tramées halftone, associé à des aplats de couleur propres en 2 paliers et rim-light lumineux détachant la pièce du fond noir.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#B8C4D4 et #7D8B9E (métal acier froid et gris neutre contrasté)",
+        "secondary": "#343C4A (anthracite ombré avec micro-trame halftone)",
+        "shadows": "#0E1117 (aplats d'encre noire profonds)",
+        "accent_functional": "1 à 2 accents néon vifs ciblés (cyan #00E5FF, magenta #FF2A85 ou ambre #FF8C1A) sur l'organe fonctionnel actif"
+      },
+      "lighting": "Éclairage comic très contrasté : rim-light clair ou néon le long des contours externes + zones d'ombre encrées.",
+      "reference_adherence": {
+        "silhouette": "Préserver strictement la silhouette, les proportions et les points d'ancrage du modèle de référence.",
+        "angle_and_pose": "Conserver exactement l'angle et l'orientation de la référence.",
+        "style_transfer_rule": "Habiller la géométrie de référence d'un encrage nerveux à hachures/trames tout en gardant la clarté immédiate du cel-shading et d'un accent néon fonctionnel."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Re-dessiner toute la base invariante en aplats cel-shaded acier/anthracite (#B8C4D4, #7D8B9E, #343C4A) cernés d'un encrage noir dynamique avec hachures mécaniques sur les biseaux et micro-trames halftone dans les ombres.",
+        "functional_integration": "Intégrer les ajouts fonctionnels avec la même écriture BD encrée/tramée et activer 1 à 2 accents néon ciblés (cyan, magenta ou ambre) sur le cœur mécanique de la fonction.",
+        "cohesion_check": "Vérifier que les hachures, les micro-trames et le cel-shading s'appliquent autant aux segments conservés qu'aux pièces nouvellement greffées."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Équilibre parfait entre caractère brut de bande dessinée JDR et lisibilité immédiate de carte à jouer, aucun texte ni bulle.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucune bulle de BD, aucun photoréalisme 3D mou, aucun décor derrière l'implant."
+    },
+    "anime_noir_neon": {
+      "display_name": "Anime Cyber-Noir Néon (style Lazyspar7an / Edgerunners)",
+      "description": "Illustration anime nocturne cinématique à fort contraste chiaroscuro : trait incisif, ombres noires profondes à bords tranchés et double rim-light néon vibrant.",
+      "medium_and_rendering": "Illustration anime digitale moderne haute tension (neo-noir cyberpunk anime illustration), surfaces métalliques sombres satinées découpées par des ombres franches et des éclairages de rue néon.",
+      "linework_and_shading": "Trait anime fin et nerveux, grandes masses d'ombres noires profondes à bords tranchés (hard-cut chiaroscuro) et dégradés subtils uniquement dans les reflets de lumière néon.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#1E2533 et #3B465C (métal nocturne sombre et graphite bleuté)",
+        "secondary": "#11151E (blindage mat immergé dans l'ombre)",
+        "shadows": "#05070B (aplats noirs profonds très étendus)",
+        "accent_functional": "Double rim-light néon cyan #00F0FF et magenta #FF2A85 (avec touches vert acide #39FF14 si utile) longeant les arêtes et le module actif"
+      },
+      "lighting": "Éclairage nocturne dramatique à contre-jour : deux sources latérales néon opposées (cyan d'un côté, magenta de l'autre) sculptant la silhouette sur le fond noir.",
+      "reference_adherence": {
+        "silhouette": "Conserver fidèlement la silhouette générale, les proportions et la structure anatomique de la référence.",
+        "angle_and_pose": "Respecter exactement l'angle de vue, l'orientation et la posture de l'image de référence.",
+        "style_transfer_rule": "Plonger le modèle et ses ajouts fonctionnels dans un clair-obscur anime nocturne, révélés par des arêtes néon tranchées et nettes."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Immerger les zones invariantes du gabarit dans des métaux nocturnes sombres (#1E2533, #11151E) et de grands aplats d'ombres noires (#05070B) à bords tranchés, sculptés par un double rim-light néon latéral cyan et magenta.",
+        "functional_integration": "Faire jaillir la fonctionnalité ajoutée depuis la zone anatomique modifiée en exploitant les mêmes ombres tranchées et en concentrant l'éclat néon le plus vif sur l'organe actif.",
+        "cohesion_check": "Vérifier que la silhouette reste parfaitement lisible sur le fond #000000 grâce aux liserés néon continus et que le gris clair neutre du gabarit a entièrement cédé place au clair-obscur nocturne."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Esthétique anime Edgerunners nocturne dramatique, reflets électriques nets sans brume floue, silhouette parfaitement détachée du fond noir.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucun caractère japonais décoratif, aucun personnage porteur, aucun décor urbain derrière l'implant."
+    },
+    "anime_cel_hybrid": {
+      "display_name": "Hybride Anime Cyber-Noir + Cel-Shaded Cyberware",
+      "description": "Fusion entre les volumes chromés stylisés et la lisibilité d'icône du cel_shaded_cyberware (Molten Vow) et le chiaroscuro + double rim-light néon de anime_noir_neon (Lazyspar7an).",
+      "medium_and_rendering": "Illustration anime-icône stylisée en cel-shading cinématique : plaques chromées/anthracite lisibles au premier regard baignées d'un éclairage nocturne bicouleur.",
+      "linework_and_shading": "Contours sombres nets et réguliers (hérités du cel-shaded cyberware), ombres franches très contrastées à grands aplats noirs, et double liseré rim-light néon net sur les biseaux externes.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#9AA8BC et #556278 (acier chromé stylisé refroidi par l'ambiance nocturne)",
+        "secondary": "#232A38 (graphite sombre pour les masses ombrées)",
+        "shadows": "#090B10 (ombres tranchées profondes)",
+        "accent_functional": "Double rim-light néon cyan #00F0FF / magenta #FF2A85 et cœur fonctionnel lumineux saturé"
+      },
+      "lighting": "Éclairage bicolore néon contrasté (key light froide + contre-jour cyan/magenta net) conservant une lecture immédiate à petite taille.",
+      "reference_adherence": {
+        "silhouette": "Préserver strictement l'enveloppe anatomique, les proportions et les segments du modèle de référence.",
+        "angle_and_pose": "Maintenir exactement l'orientation et la posture de la référence.",
+        "style_transfer_rule": "Combiner la clarté iconique en cel-shading des pièces métalliques avec la dramaturgie nocturne et le double rim-light néon."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Transposer les plaques invariantes en cel-shading net refroidi (#9AA8BC, #556278, #232A38) avec ombres nocturnes franches (#090B10) et double liseré rim-light cyan/magenta sur les bords externes.",
+        "functional_integration": "Intégrer les ajouts fonctionnels avec la même simplicité iconique en cel-shading et les illuminer par un cœur saturé + contre-jour néon bicolore.",
+        "cohesion_check": "Vérifier que l'ensemble conserve la lisibilité instantanée d'une icône de carte tout en affichant l'éclairage nocturne bicolore uniforme."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Lisibilité maximale en format vignette de carte tout en conservant une atmosphère anime nocturne électrique, zéro flou baveux.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucun chiffre, aucun photoréalisme granuleux, aucun décor d'arrière-plan."
+    },
+    "anime_ink_hybrid": {
+      "display_name": "Hybride Anime Cyber-Noir + Encre & Trames BD",
+      "description": "Fusion entre l'encrage nerveux, les hachures/trames halftone (Pipeburn) et le chiaroscuro nocturne à rim-lights néon sélectifs (Lazyspar7an).",
+      "medium_and_rendering": "Illustration manga/anime néo-noir en encre sombre et trames halftone, traversée par des liserés lumineux néon sélectifs sur base quasi monochrome.",
+      "linework_and_shading": "Trait encré nerveux à épaisseur dynamique, hachures mécaniques fines, trames de points (halftone) dans les zones de transition et vastes aplats d'encre noire profonde.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#D8E0EB et #8C96A6 (gris encrés et blancs tramés sur base sombre)",
+        "secondary": "#2A303B (zones tramées halftone sombres)",
+        "shadows": "#050608 (aplats d'encre noire pure)",
+        "accent_functional": "Rim-lights néon sélectifs cyan #00F0FF et magenta #FF2A85 (ou vert acide) tranchant sur la base monochrome sombre"
+      },
+      "lighting": "Clair-obscur dramatique d'encre noire percé par de fines arêtes lumineuses néon sur les contours et le mécanisme clé.",
+      "reference_adherence": {
+        "silhouette": "Calquer fidèlement la silhouette, la pose et la découpe anatomique de la référence.",
+        "angle_and_pose": "Conserver exactement l'angle de vue et le cadrage de la référence.",
+        "style_transfer_rule": "Traduire l'implant en encrage manga/comic sombre à hachures et trames, rehaussé uniquement par des reflets néon chirurgicaux."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Réinterpréter toutes les zones invariantes en encrage manga sombre quasi monochrome (#D8E0EB, #8C96A6, trames halftone #2A303B et aplats d'encre #050608), percé par de fins filets rim-light néon sur les contours.",
+        "functional_integration": "Sculpter les pièces ajoutées avec le même encrage hachuré et utiliser des filets néon cyan/magenta chirurgicaux pour guider l'œil droit vers la zone modifiée et son mécanisme actif.",
+        "cohesion_check": "Vérifier l'équilibre monochrome sombre : les couleurs néon doivent rester strictement confinées aux arêtes rim-light et points d'activation, jamais en gros aplats colorés."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Contraste extrême entre encre noire/trames et filets néon électriques, rendu planche manga cyber-noir haut de gamme.",
+      "negative_directives": "Aucun cadre de carte, aucune bulle de BD, aucun texte, aucun dégradé 3D lisse, aucun décor urbain derrière l'implant."
+    },
+    "cyberpunk_tri_hybrid": {
+      "display_name": "Tri-Hybride Anime Noir + Cel-Shaded + Encre & Trames BD",
+      "description": "Synthèse ultime des 3 styles : lisibilité cel-shaded des volumes métalliques (Molten Vow), encrage/hachures/trames halftone (Pipeburn) et éclairage nocturne à double rim-light néon (Lazyspar7an).",
+      "medium_and_rendering": "Illustration signature cyberpunk 2D combinant structure cel-shaded nette, détails mécaniques encrés avec hachures/halftone dans les ombres, et éclairage cinématique anime à double rim-light néon.",
+      "linework_and_shading": "Contours encrés dynamiques nets autour des pièces, hachures fines sur les chanfreins et micro-trames halftone dans les creux ombrés, associés à des aplats métalliques cel-shaded en 2–3 paliers francs.",
+      "palette": {
+        "background": "#000000 (noir pur uniforme)",
+        "primary": "#B8C6D9 et #728096 (acier chromé stylisé refroidi)",
+        "secondary": "#2A3140 (anthracite ombré avec trame halftone)",
+        "shadows": "#07090D (aplats d'encre noire profonds)",
+        "accent_functional": "Double rim-light néon cyan #00F0FF + magenta #FF2A85 (avec cœur fonctionnel lumineux saturé) détachant nettement la silhouette du fond noir"
+      },
+      "lighting": "Éclairage tri-couche : lumière principale nette pour les volumes cel-shaded, ombres d'encre profonde et double contre-jour néon cyan/magenta le long des bords externes.",
+      "reference_adherence": {
+        "silhouette": "Respecter strictement la silhouette, l'échelle relative et la découpe modulaire de l'image de référence.",
+        "angle_and_pose": "Conserver exactement l'angle de vue, l'orientation et la posture de la référence.",
+        "style_transfer_rule": "Unifier l'icône cel-shaded, l'encrage BD à hachures/trames et le clair-obscur anime néon dans un rendu cohérent et immédiatement lisible en taille carte."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Habiller toutes les zones invariantes en acier cel-shaded refroidi (#B8C6D9, #728096), cerné de contours encrés nets (#07090D), avec hachures sur les biseaux, trames halftone dans les zones ombrées (#2A3140) et double rim-light cyan/magenta.",
+        "functional_integration": "Ouvrir ou adapter physiquement la zone ciblée pour greffer les mécanismes fonctionnels dans la même tri-couche (aplats cel-shaded + halftone en sous-face + hachures + contre-jour/tranchant néon cyan et magenta).",
+        "cohesion_check": "Vérifier la présence harmonieuse des 3 couches (cel-shading + halftone/hachures + double rim-light néon) sur la totalité de l'implant sans collision visuelle ni zone laissée brute."
+      },
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Style signature idéal pour deck Cyberpunk : impact graphique maximal, lisible à distance de table tout en restant riche de près.",
+      "negative_directives": "Aucun cadre de carte, aucun texte, aucune bulle, aucun photoréalisme 3D mou, aucun décor derrière l'implant."
+    },
+    "industrial_risograph_orange": {
+      "display_name": "Sérigraphie Industrielle Trichrome (Noir / Argent / Orange)",
+      "description": "Esthétique affiche sérigraphiée / risographie industrielle à très fort contraste appliquée à tout implant : encre noire profonde, grain lithographique, trames halftone fines, reflets secs gris argenté et accents orange sécurité (#FF5E00) sur fond charbon très discret.",
+      "medium_and_rendering": "Illustration éditoriale sérigraphiée / risographie industrielle (high-contrast 3-color screenprint & lithographic risograph print art), rendu imprimé net et tactile applicable à n'importe quelle anatomie ou matériau de référence.",
+      "linework_and_shading": "Aplats d'encre noire dense dans les creux et ombres portées, grain de papier imprimé et trames de points halftone fines dans les demi-teintes, reflets spéculaires secs blanc cassé / gris argenté sur les arêtes éclairées.",
+      "palette": {
+        "background": "#08090B ou #000000 (fond noir charbon très discret avec grain de papier subtil — aucun damier orange ni grosses lettres)",
+        "primary": "#DCE0E4 et #8E949C (gris argenté et reflets blanc cassé très secs à fort contraste)",
+        "secondary": "#2A2D33 (gris sombre traité en trame halftone fine pour les demi-teintes)",
+        "shadows": "#060708 (aplats d'encre noire dense)",
+        "accent_functional": "#FF5E00 et #D94B00 (orange sécurité vif limité aux zones actives, joints ou points focaux de la fonctionnalité, plus légers reflets chauds sur les biseaux)"
+      },
+      "lighting": "Éclairage dramatique très contrasté : lumière froide franche découpant les arêtes argentées + légers reflets chauds orange sécurité émanant des points focaux actifs, détachant nettement la silhouette du fond sombre.",
+      "reference_adherence": {
+        "silhouette": "Respecter fidèlement la silhouette, la posture, l'angle et les proportions exactes du modèle ou de la référence demandée sans modifier sa morphologie de base.",
+        "angle_and_pose": "Conserver exactement l'orientation, la finesse ou l'épaisseur du modèle et le cadrage de la référence.",
+        "style_transfer_rule": "Appliquer uniquement la technique d'impression sérigraphiée trichrome (Noir Encre / Gris Argenté tramé / Orange Sécurité #FF5E00) sur le modèle anatomique tel quel, avec fond sombre très discret."
+      },
+      "style_evolution_rules": {
+        "base_transformation": "Transposer les surfaces et volumes exacts du modèle de référence — sans alourdir ni changer son anatomie — en sérigraphie trichrome à ombres d'encre noire dense, grain lithographique, trames halftone fines et reflets secs gris argenté.",
+        "functional_integration": "Dessiner uniquement les mécanismes demandés par la fonctionnalité dans la même écriture imprimée (encre noire + halftone + arêtes argentées) et placer les accents orange sécurité (#FF5E00) sur leurs points focaux actifs.",
+        "cohesion_check": "Vérifier que la morphologie exacte du modèle d'implant est respectée (aucun sur-blindage non demandé), en trichromie stricte Noir / Argent-Gris / Orange Sécurité #FF5E00 sur fond charbon calme sans damier ni typographie."
+      },
+      "english_prompt_core": "High-contrast 3-color industrial screenprint and lithographic risograph print illustration, rendered strictly in a gritty 3-color palette of deep ink black (#060708), silver-grey and off-white dry edge highlights (#DCE0E4) with fine halftone dot stipple grain in midtones, and selective vivid safety-orange (#FF5E00) accents on active functional seams and warm edge reflections, isolated on a clean discreet matte charcoal-black (#08090B) background with subtle paper print grain, NO busy checkerboard, NO giant typography.",
+      "canvas_ratio": "4:3",
+      "extra_prompt_directives": "Esthétique print éditoriale brute et tactile (sérigraphie trichrome + grain halftone fin + forts contrastes d'encre) appliquée fidèlement à la morphologie exacte de l'implant, sur fond noir charbon discret.",
+      "negative_directives": "Aucun damier orange ou gris chargé, aucune grosse typographie en arrière-plan, aucun cyan ou magenta, aucun alourdissement anatomique non demandé, aucun cadre de carte, aucun texte."
+    }
+  },
+  "rarity_accents": {
+    "Standard": "Finition sobre utilitaire, sans ornementation superflue.",
+    "Grand public": "Lignes adoucies, ergonomie civile propre et discrète.",
+    "Utilitaire": "Carters industriels pratiques, marquages techniques minimalistes.",
+    "Professionnel": "Ajustements de précision, finitions soignées haute fiabilité.",
+    "Sécurité": "Renforts géométriques rigides, aspect tactique dissuasif.",
+    "Militaire": "Blindage anguleux renforcé, rivets et plaques de protection lourdes.",
+    "Espionnage": "Profil effilé furtif, joints affleurants, aucune protubérance inutile.",
+    "Illégal / Marché noir": "Modifications agressives apparentes, câblage ou buses exposés, look brutal.",
+    "Luxe": "Surfaces lisses prestigieuses, finitions raffinées et incrustations élégantes.",
+    "Prototype": "Architecture expérimentale asymétrique, modules novateurs visibles."
+  }
+}

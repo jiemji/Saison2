@@ -1,0 +1,1276 @@
+{
+  "version": 1,
+  "shape": "circle",
+  "cols": 20,
+  "rows": 20,
+  "heights": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    [
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "elements": [
+    {
+      "id": "el_mxhuqk5a_q7ob3",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 12
+        },
+        {
+          "x": 7,
+          "y": 12
+        },
+        {
+          "x": 7,
+          "y": 13
+        },
+        {
+          "x": 8,
+          "y": 13
+        },
+        {
+          "x": 9,
+          "y": 13
+        },
+        {
+          "x": 10,
+          "y": 13
+        },
+        {
+          "x": 11,
+          "y": 13
+        },
+        {
+          "x": 12,
+          "y": 13
+        },
+        {
+          "x": 13,
+          "y": 13
+        },
+        {
+          "x": 13,
+          "y": 12
+        },
+        {
+          "x": 14,
+          "y": 12
+        },
+        {
+          "x": 14,
+          "y": 7
+        },
+        {
+          "x": 14,
+          "y": 6
+        },
+        {
+          "x": 13,
+          "y": 6
+        },
+        {
+          "x": 13,
+          "y": 5
+        },
+        {
+          "x": 12,
+          "y": 5
+        },
+        {
+          "x": 11,
+          "y": 5
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 9,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 5
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhur1jq_oep65",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 9
+        },
+        {
+          "x": 0,
+          "y": 10
+        },
+        {
+          "x": 0,
+          "y": 11
+        },
+        {
+          "x": 0,
+          "y": 12
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhur5fc_0ms9i",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 11,
+          "y": 0
+        },
+        {
+          "x": 12,
+          "y": 0
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhur82t_e6ioe",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 19,
+          "y": 7
+        },
+        {
+          "x": 19,
+          "y": 8
+        },
+        {
+          "x": 19,
+          "y": 9
+        },
+        {
+          "x": 19,
+          "y": 10
+        },
+        {
+          "x": 19,
+          "y": 11
+        },
+        {
+          "x": 19,
+          "y": 12
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuratt_fefc1",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 7,
+          "y": 19
+        },
+        {
+          "x": 8,
+          "y": 19
+        },
+        {
+          "x": 9,
+          "y": 19
+        },
+        {
+          "x": 10,
+          "y": 19
+        },
+        {
+          "x": 11,
+          "y": 19
+        },
+        {
+          "x": 12,
+          "y": 19
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhurgu9_mvsyb",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 2,
+          "y": 15
+        },
+        {
+          "x": 2,
+          "y": 16
+        },
+        {
+          "x": 3,
+          "y": 16
+        },
+        {
+          "x": 3,
+          "y": 17
+        },
+        {
+          "x": 4,
+          "y": 17
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhurogl_vkhoa",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 4
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhurw5a_8901f",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 16,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 2
+        },
+        {
+          "x": 16,
+          "y": 3
+        },
+        {
+          "x": 17,
+          "y": 3
+        },
+        {
+          "x": 17,
+          "y": 4
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhus1fx_vdzpc",
+      "type": "glass",
+      "cells": [
+        {
+          "x": 15,
+          "y": 17
+        },
+        {
+          "x": 16,
+          "y": 17
+        },
+        {
+          "x": 16,
+          "y": 16
+        },
+        {
+          "x": 17,
+          "y": 16
+        },
+        {
+          "x": 17,
+          "y": 15
+        }
+      ],
+      "height": 1.5,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutb8r_7lmuj",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 1,
+          "y": 5
+        },
+        {
+          "x": 1,
+          "y": 6
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutf1o_y9y4b",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 6,
+          "y": 1
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuth7e_nc3ta",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 13,
+          "y": 1
+        },
+        {
+          "x": 14,
+          "y": 1
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutjjt_vix33",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 18,
+          "y": 5
+        },
+        {
+          "x": 18,
+          "y": 6
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutlpk_pdum6",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 1,
+          "y": 13
+        },
+        {
+          "x": 1,
+          "y": 14
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutoq7_fjv4m",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 5,
+          "y": 18
+        },
+        {
+          "x": 6,
+          "y": 18
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutqx2_lzni8",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 13,
+          "y": 18
+        },
+        {
+          "x": 14,
+          "y": 18
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhutt15_alsl8",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 18,
+          "y": 13
+        },
+        {
+          "x": 18,
+          "y": 14
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuuutn_qfw4l",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 5,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 5,
+          "y": 9
+        }
+      ],
+      "height": 1.5,
+      "label": "Ascenseur",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuva04_dz2ue",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 14,
+          "y": 10
+        },
+        {
+          "x": 15,
+          "y": 10
+        },
+        {
+          "x": 15,
+          "y": 11
+        },
+        {
+          "x": 14,
+          "y": 11
+        }
+      ],
+      "height": 1.5,
+      "label": "Ascenseur",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuvkfg_km5wa",
+      "type": "table",
+      "cells": [
+        {
+          "x": 8,
+          "y": 2
+        }
+      ],
+      "height": 0.5,
+      "label": "Chaise",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuvtgd_wdq8j",
+      "type": "table",
+      "cells": [
+        {
+          "x": 11,
+          "y": 2
+        }
+      ],
+      "height": 0.5,
+      "label": "Chaise",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuvxnf_fvlid",
+      "type": "cover",
+      "cells": [
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 1
+        },
+        {
+          "x": 11,
+          "y": 1
+        },
+        {
+          "x": 12,
+          "y": 1
+        }
+      ],
+      "height": 0.5,
+      "label": "Ordinateur et poste de contrôle",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuw7n4_iygik",
+      "type": "cover",
+      "cells": [
+        {
+          "x": 7,
+          "y": 18
+        },
+        {
+          "x": 8,
+          "y": 18
+        },
+        {
+          "x": 9,
+          "y": 18
+        },
+        {
+          "x": 10,
+          "y": 18
+        },
+        {
+          "x": 11,
+          "y": 18
+        },
+        {
+          "x": 12,
+          "y": 18
+        }
+      ],
+      "height": 0.5,
+      "label": "Ordinateur et poste de contrôle",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuwajr_xo5z9",
+      "type": "table",
+      "cells": [
+        {
+          "x": 8,
+          "y": 17
+        }
+      ],
+      "height": 0.5,
+      "label": "Chaise",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuwfqp_41kna",
+      "type": "table",
+      "cells": [
+        {
+          "x": 11,
+          "y": 17
+        }
+      ],
+      "height": 0.5,
+      "label": "Chaise",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuws1l_ntmvi",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 2,
+          "y": 5
+        },
+        {
+          "x": 2,
+          "y": 6
+        }
+      ],
+      "height": 1.5,
+      "label": "Rack d'ordinateurs",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhux8hl_5h3ae",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 17,
+          "y": 5
+        },
+        {
+          "x": 17,
+          "y": 6
+        }
+      ],
+      "height": 1.5,
+      "label": "Rack d'ordinateurs",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhux9wt_gkdzj",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 17,
+          "y": 13
+        },
+        {
+          "x": 17,
+          "y": 14
+        }
+      ],
+      "height": 1.5,
+      "label": "Rack d'ordinateurs",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuxb6q_vh7d5",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 2,
+          "y": 13
+        },
+        {
+          "x": 2,
+          "y": 14
+        }
+      ],
+      "height": 1.5,
+      "label": "Rack d'ordinateurs",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuxs30_1t57c",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 5,
+          "y": 10
+        },
+        {
+          "x": 5,
+          "y": 11
+        }
+      ],
+      "height": 1.5,
+      "label": "penderie combinaisons spatiales",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuy1xj_p74am",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 6,
+          "y": 10
+        },
+        {
+          "x": 6,
+          "y": 11
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuyfyr_jwr3x",
+      "type": "wall",
+      "cells": [
+        {
+          "x": 14,
+          "y": 8
+        },
+        {
+          "x": 14,
+          "y": 9
+        }
+      ],
+      "height": 2,
+      "label": "",
+      "color": null,
+      "rotation": 0
+    },
+    {
+      "id": "el_mxhuyo65_5c5w4",
+      "type": "tall",
+      "cells": [
+        {
+          "x": 15,
+          "y": 8
+        },
+        {
+          "x": 15,
+          "y": 9
+        }
+      ],
+      "height": 1.5,
+      "label": "penderie combinaisons spatiales",
+      "color": null,
+      "rotation": 0
+    }
+  ]
+}

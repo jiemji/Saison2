@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "auto_discover_folders": true,
+  "types": {
+    "bras": {
+      "label": "Bras",
+      "aliases": [
+        "bras",
+        "arm",
+        "arms",
+        "avant-bras",
+        "biceps",
+        "epaule"
+      ],
+      "anatomy_zones": [
+        "épaule / attache",
+        "articulation du coude",
+        "avant-bras (cubitus/radius)",
+        "poignet",
+        "poing / structure externe"
+      ],
+      "formalism_notes": "Conserver la silhouette et l'inclinaison du bras de référence ; concentrer les modifications fonctionnelles sur l'avant-bras, les articulations ou le poignet."
+    },
+    "main": {
+      "label": "Main",
+      "aliases": [
+        "main",
+        "mains",
+        "hand",
+        "hands",
+        "paume",
+        "doigt",
+        "doigts"
+      ],
+      "anatomy_zones": [
+        "poignet / manchette",
+        "paume / métacarpe",
+        "pouce",
+        "phalanges / doigts",
+        "bout des doigts / ongles"
+      ],
+      "formalism_notes": "Conserver la posture ouverte/articulée de la main de référence ; intégrer les fonctionnalités dans la paume, les phalanges ou le poignet."
+    },
+    "jambe": {
+      "label": "Jambe",
+      "aliases": [
+        "jambe",
+        "jambes",
+        "leg",
+        "legs",
+        "cuisse",
+        "genou",
+        "tibia"
+      ],
+      "anatomy_zones": [
+        "cuisse / fémur",
+        "articulation du genou",
+        "tibia / face avant",
+        "mollet / face arrière",
+        "cheville / pied"
+      ],
+      "formalism_notes": "Conserver le profil et l'angle de flexion de la jambe de référence ; placer les ajouts mécaniques le long du fémur, du genou ou du tibia/mollet."
+    },
+    "pied": {
+      "label": "Pied",
+      "aliases": [
+        "pied",
+        "pieds",
+        "foot",
+        "feet",
+        "semelle",
+        "cheville",
+        "mollet"
+      ],
+      "anatomy_zones": [
+        "bas du tibia / cheville",
+        "talon / tendon d'Achille",
+        "voûte plantaire / semelle",
+        "avant-pied / orteils",
+        "tranches latérales"
+      ],
+      "formalism_notes": "Conserver le cadrage bas de jambe + pied de profil ; focaliser la modification sur la semelle, le talon, la cheville ou la pointe."
+    },
+    "cerveau": {
+      "label": "Cerveau",
+      "aliases": [
+        "cerveau",
+        "cerveaux",
+        "brain",
+        "neural",
+        "neuronal",
+        "cortex",
+        "tete"
+      ],
+      "anatomy_zones": [
+        "hémisphère gauche / circuits",
+        "hémisphère droit / processeur",
+        "scissure centrale / pont neural",
+        "périphérie corticale / ondes",
+        "nœuds / ports de puce"
+      ],
+      "formalism_notes": "Conserver la symétrie/bipartition du cerveau de référence ; exprimer la fonction via la topologie des circuits, des modules centraux, des ondes ou des boucliers intégrés."
+    },
+    "oeil_oreille": {
+      "label": "Œil, Oreille & Sensoriel",
+      "aliases": [
+        "oeil_oreille",
+        "oeil et oreille",
+        "oeil",
+        "yeux",
+        "oreille",
+        "oreilles",
+        "nez",
+        "sensoriel",
+        "optique",
+        "auditif",
+        "eye",
+        "ear"
+      ],
+      "anatomy_zones": [
+        "pupille / iris / lentille oculaire",
+        "pavillon / conduit auditif",
+        "capteur nasal / olfactif",
+        "faisceaux / ondes sensorielles"
+      ],
+      "formalism_notes": "Conserver le formalisme de la référence sensorielle (ou isoler l'organe ciblé si la référence représente l'ensemble œil/oreille/nez et que la description cible spécifiquement l'œil ou l'oreille)."
+    },
+    "torse": {
+      "label": "Torse",
+      "aliases": [
+        "torse",
+        "thorax",
+        "poitrine",
+        "coeur",
+        "poumons",
+        "organes",
+        "torso",
+        "chest",
+        "cage thoracique"
+      ],
+      "anatomy_zones": [
+        "cage thoracique / plaques pectorales",
+        "sternum / cœur-réacteur central",
+        "poumons / filtres latéraux",
+        "abdomen / compartiments internes",
+        "colonne / épaules"
+      ],
+      "formalism_notes": "Conserver la silhouette frontale ou 3/4 du buste/torse de référence ; loger les mécanismes au niveau du sternum, des plaques pectorales, des poumons ou du noyau central."
+    }
+  }
+}
