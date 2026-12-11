@@ -145,20 +145,18 @@ Style Constraints: [STYLE.EXTRA_PROMPT_DIRECTIVES]. [STYLE.NEGATIVE_DIRECTIVES].
 
 #### Variante B — Vue « Google Maps » (Zénithale / Top-Down 90°, `--view topdown`)
 ```text
-[STYLE.MEDIUM_AND_RENDERING — STYLE.DISPLAY_NAME]. [STYLE.LINEWORK_AND_SHADING]. Color & Lighting: [STYLE.PALETTE (background used ONLY on null out-of-map margins)] — [STYLE.LIGHTING].
+FLAT 2D STRICTLY-OVERHEAD 90-DEGREE NADIR FLOOR-PLAN ([STYLE.MEDIUM_AND_RENDERING — STYLE.DISPLAY_NAME], Roll20 / Foundry VTT flat 2D top-down battlemap, exact Google Maps straight-down satellite camera pointing vertically at the floor). [STYLE.LINEWORK_AND_SHADING]. Color & Lighting: [STYLE.PALETTE (background used ONLY on null out-of-map margins)] — [STYLE.LIGHTING].
 
-Use the attached blockout image (<blockout.png>) STRICTLY as a top-down 90-degree geometric layout blueprint ONLY: COMPLETELY IGNORE and REPLACE 100% of its flat solid placeholder colors and redraw the entire tactical VTT battlemap from scratch in the exact [STYLE.DISPLAY_NAME] medium and aesthetic described above.
+CRITICAL CAMERA & ALIGNMENT LOCK (DO NOT VIOLATE):
+- 100% FLAT 2D ORTHOGRAPHIC STRAIGHT-DOWN VIEW ONLY: ABSOLUTELY NO isometric perspective, NO 3/4 diorama angle, NO tilted camera, NO 3D cutaway, NO diagonal rotation, and NO visible vertical wall faces.
+- Maintain exact 1:1 pixel-for-pixel 2D overlay alignment with the attached flat blueprint image (<blockout.png>): every wall line must stay strictly horizontal (0°) and vertical (90°) parallel to the image edges, showing ONLY the flat sliced horizontal top cross-section of the walls.
+- COMPLETELY IGNORE and REPLACE 100% of the blockout's flat solid placeholder colors and redraw the entire tactical VTT battlemap from scratch in the exact [STYLE.DISPLAY_NAME] medium and aesthetic described above.
+- Tactically clean VTT map: NO characters, NO tokens, NO grid lines, NO floating text or UI labels.
 
-Scene & Geometry (STRICT):
-- Strict 90-degree orthographic top-down ("Google Maps" vertical satellite view) tactical battlemap of a [TYPE DE LIEU] in a [UNIVERS / CONTEXTE UTILISATEUR] setting — zero perspective tilt on walls, North at top, East right, South bottom, West left.
-- Keep EXACTLY the rectangular [COLS] x [ROWS] grid (aspect ratio [RATIO]), orthogonal contours, and exact (x, y) position of every structure and Southeast directional shadow in <blockout.png> — do NOT crop to a square.
-- Express elevation differences (`heights` and wall/obstacle heights) through crisp Southeast-pointing cast shadows proportional to height, sharp cliff/tier edges, and recessed inner shadows in pits/basins.
-- Tactically clean VTT map: NO characters, NO tokens, NO floating text or UI labels.
-
-Environment & Blockout Element Mapping (top-down view in [STYLE.DISPLAY_NAME]):
+Flat Top-Down Surface Mapping (ALL objects described strictly from directly above — top surfaces only, never mention wall heights in meters or "tall" vertical faces):
 - Ground `0h` (neutral grey in blockout) & perimeter: [TEXTURE VUE DU DESSUS + PÉRIPHÉRIE SI GRANDE CARTE].
-- Elevated tiers (`+0.5h`..`+2.5h`) and pits (`-1.0h`): [TOITURES/SOLS SURÉLEVÉS, DÉCROCHÉS, BASSIN ENCAISSÉ].
-- Block `[HEX]` (`type`, `bbox`, `label`): [ASPECT VU DU DESSUS ADAPTÉ AU `label`, À L'UNIVERS ET AU STYLE CHOISI].
+- Sunken pits / basins and raised platforms: [FOND ENCAISSÉ OU TOITURE/PLATEFORME VUE À PLAT DU DESSUS].
+- Block `[HEX]` (`type`, `bbox`, `label`): [SURFACE SUPÉRIEURE VUE STRICTEMENT À LA VERTICALE DU DESSUS, ADAPTÉE AU `label`, À L'UNIVERS ET AU STYLE CHOISI].
 
 Style Constraints: [STYLE.EXTRA_PROMPT_DIRECTIVES]. [STYLE.NEGATIVE_DIRECTIVES].
 ```
